@@ -1,0 +1,28 @@
+{
+  "name": "ems",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/paras-chauhan143/employee-management-system#readme",
+  "bugs": {
+    "url": "https://github.com/paras-chauhan143/employee-management-system/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/paras-chauhan143/employee-management-system.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "mai": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.1.14",
+    "parcel": "^2.16.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "tailwindcss": "^4.1.14"
+  },
+  "devDependencies": {}
+}

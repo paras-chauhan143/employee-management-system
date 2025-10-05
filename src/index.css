@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+#tasklist::-webkit-scrollbar{
+
+    display: none;
+}
+
+body {
+    background-attachment: #1111;
+}
+
+#Alltask::-webkit-scrollbar{
+    display: none;
+}
